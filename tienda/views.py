@@ -61,7 +61,7 @@ def actualizar_producto(request, id):
 def borrar_producto(request, id):
     producto = Producto.objects.get(id=id)
     producto.delete()
-    messages.success(request,"mensaje desde la view!!!!!")
+    messages.success(request,"Producto borrado exitosamente")
     return redirect("lista_productos")
 
 
